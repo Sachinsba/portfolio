@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="https://www.thymeleaf.org">
+	<head>
+		<meta charset="ISO-8859-1">
+		<title>My Lessons</title>
+	</head>
+	<body>
+		<h1 style="color:red">Welcome to my lessons!!</h1>
+		<div>
+			<table border="1">
+			<thead>
+				<tr>
+					<th scope="col">Lesson Id</th>
+					<th scope="col">Lesson Name</th>
+					<th scope="col">Lesson Topics</th>
+					<th scope="col">Lessons link</th>
+					<th scope="col">Course Id</th>
+				</tr>
+			</thead>
+			<tbody> 
+				<tr>
+					<th th:text="${lesson.lessonId}"></th>
+					<td th:text="${lesson.lessonName}"></td>
+					<td th:text="${lesson.topics}"></td>
+					<td th:text="${lesson.link}"></td>
+					<td th:text="${lesson.course.courseId}"></td>
+				</tr>
+			</tbody>
+		</table>
+		</div>
+		<br><br>
+		<div class="container">
+			<iframe width="300" height="300" 
+			th:src="${lesson.link}"
+			title="YouTube video player" 
+			frameborder="0" 
+			allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+			allowfullscreen></iframe>
+		</div>
+		
+		<div class="container">
+			<h3>Leave a comment here:</h3>
+			<form action="/addComment" method="post">
+				<textarea name="comment"></textarea>
+				<input type="submit" value="addComment">
+			</form>
+		</div><br>
+		
+		<div>
+			<h3>Comments:</h3>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="ISO-8859-1">
+		<title>Registration Form</title>
+		<style>
+		fieldset {
+			border-width: medium;
+		}
+		
+		form {
+			align-content: center;
+			
+		}
+		</style>
+	</head>
+	<body>
+		<form action="/addUser" method="post">
+			<fieldset style="background-color: antiquewhite">
+				<h1 style="color:red">Welcome to registration page!!</h1>
+				<label>FirstName:</label> 
+				<input type="text" name="firstName" placeholder="FirstName" required><br>
+				<br> 
+				<label>LastName:</label> 
+				<input type="text" name="lastName" placeholder="LastName" required><br>
+				<br>
+				 <label>Email:</label> 
+				 <input type="text" id="email" name="email" placeholder="Email" required><br>
+				<br> 
+				<label>Password:</label> 
+				<input type="text" name="password" placeholder="Password" required><br>
+				<br>
+				 <label>Role:</label> 
+				 <input type="Radio" name="Role" value="trainer" required>Trainer
+				<input type="Radio" name="Role" value="student" required>Student <br>
+				<br> 
+				
+				<label>Mobile:</label> 
+				<input type="text" name="mobile" placeholder="Enter your mobile number" required><br>
+				<br> 
+				<input type="submit">
+			</fieldset>
+		</form>
+	</body>
+</html>

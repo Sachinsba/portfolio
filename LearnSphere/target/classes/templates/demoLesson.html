@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="ISO-8859-1">
+        <title>Demo Lesson</title>
+    </head>
+    <style>
+        h1{
+            color: blueviolet;
+            text-align: center;
+        }
+        .frm{
+            padding: 0px 600px;
+            text-align: center;
+        }
+        .btn{
+            background-color: yellow;
+            color:red;
+        }
+    </style>
+    <body>
+        <h1>Welcome to Demo page!</h1>
+        <form action="/goToLesson" method="post" class="frm">
+            <fieldset style="background-color: antiquewhite;">
+                <label style="color:blueviolet;">Lesson Id:</label>
+                <input type="text" name="lessonId" placeholder="Lesson Id" required>
+                <br><br>
+                <button type="submit" class="btn">Start Lesson</button>
+            </fieldset>
+        </form>
+    </body>
+</html>

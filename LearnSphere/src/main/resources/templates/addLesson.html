@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="ISO-8859-1">
+        <title>Add Lesson</title>
+    </head>
+    <body>
+        <h1>Add a new Lesson</h1>
+        <form action="/lesson" method="post">
+            <fieldset style="background-color: aquamarine">
+                <label>Course Id</label>
+                <input type="text" name="courseId" required><br><br>
+                
+                <label>Lesson Id</label>
+                <input type="text" name="lessonId" required><br><br>
+                
+                <label>Lesson Name</label>
+                <input type="text" name="lessonName" required><br><br>
+                
+                <label>Lesson Topics</label>
+                <input type="text" name="topics" required><br><br>
+                
+                <label>Lesson Video Link</label>
+                <input type="text" name="link" required><br><br>
+                
+                <button type="submit">Add Lesson</button>
+            </fieldset>
+        </form>
+    </body>
+</html>

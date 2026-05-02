@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="ISO-8859-1">
+		<title>View Course</title>
+	</head>
+	<body>
+		<h1>Courses Details:</h1>
+		
+		<table border="2">
+			<thead>
+				<tr>
+					<th scope="col">Course Id</th>
+					<th scope="col">Course Name</th>
+					<th scope="col">Course Price</th>
+					<th scope="col">Lessons</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<th th:text="${course.courseId}"></th>
+					<td th:text="${course.courseName}"></td>
+					<td th:text="${course.coursePrice}"></td>
+					<td th:text="${course.Lessons}"></td>
+				</tr>
+			</tbody>
+		</table>
+	</body>
+</html>
